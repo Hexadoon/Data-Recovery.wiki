@@ -1,6 +1,6 @@
 Welcome to the Data-Recovery wiki!
 
-## Concept Statement
+## [[Concept Statement]]
 ## Meeting Schedules
 ## Meeting Logs
 ## Sprint Deliverables
