@@ -2,3 +2,8 @@
 **2:37-3:32**
 
 Did introductions. Wanted to figure out scope and how much the developers think they can accomplish in our short time frame. The game will have a story element to it, depends on how much we are able to get done with the base gameplay. Most important part of the game is movement through the environments. We will build the map. Akash will use Unity because he has more experience with it. It will be a 2D game. Art style would be close to Megaman but with more cityscape. Made working agreement. Monday Wednesday Friday as meeting days at 2PM, Akash is busy on Sundays. Will meet next on Thursday or Friday this week, start MWF schedule next week. Take about 2 weeks to get movement done. Gameplay will be a side-scrolling platformer. Akash will be able to get walking, jumping, shooting, and a basic plain by Friday. 10 hours to get test map done. Walking/ jumping 6 hours. Background map can be a simple looping picture. Mike will sketch out an outline of a map, 7 hours. Get preliminary ideas of characters done. Ryan and Nick will design a level. Team members will keep track of their hours on paper.
+
+**Check-In 6/5/2020**
+**2:02-2:48**
+
+Everyone gave their additional contact information. Akash got the player to move and jump in a small scene, the camera follows him. Mike got the background done. There will be a street and buildings in the foreground, the player will be on the street. Introduced daily check-ins, requirements will be put in the wiki. Need a second branch that Akash will use in case we need to restore things although pushing to master branch is fine since we only have one software dev. Added new tasks to the backlog. Maggie joined our team. We gave developers the weekend off and will start our next sprint on Monday.
