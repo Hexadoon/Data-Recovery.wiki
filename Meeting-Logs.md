@@ -7,3 +7,13 @@ Did introductions. Wanted to figure out scope and how much the developers think 
 **2:02-2:48**
 
 Everyone gave their additional contact information. Akash got the player to move and jump in a small scene, the camera follows him. Mike got the background done. There will be a street and buildings in the foreground, the player will be on the street. Introduced daily check-ins, requirements will be put in the wiki. Need a second branch that Akash will use in case we need to restore things although pushing to master branch is fine since we only have one software dev. Added new tasks to the backlog. Maggie joined our team. We gave developers the weekend off and will start our next sprint on Monday.
+
+**Sprint Planning 6/8/2020**
+**2:00-2:14**
+
+Went over how hours will be logged for tasks and how they will be considered done. Type estimated hours in comments, record hours logged and comments. Maggie is in finals week so she will not have any tasks. 
+
+**Sprint Planning 6/10/2020**
+**2:04-2:48**
+
+Team members showed what they accomplished during the sprint. Character model feedback (good colors, too tall, should be more pixelized, jacket looks too big, could look more muscular). Make sure characters are scaled correctly and have transparent background. Scaled character to walk on buildings in background. 
