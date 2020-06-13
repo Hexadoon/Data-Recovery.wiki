@@ -17,3 +17,9 @@ Went over how hours will be logged for tasks and how they will be considered don
 **2:04-2:48**
 
 Team members showed what they accomplished during the sprint. Character model feedback (good colors, too tall, should be more pixelized, jacket looks too big, could look more muscular). Make sure characters are scaled correctly and have transparent background. Scaled character to walk on buildings in background. 
+
+
+**Sprint Planning 6/12/2020**
+**2:03-2:34**
+
+Akash added enemy movement and damage and is working on player respawn. Akash showed his progress. Mike did the animations for jump, run, aim, and idle. Wasn’t sure how to do shooting animation. Mike showed his animations. Jump should have knees bend. Replaced “new tasks” column with “sd planned tasks” and “g planned tasks”. Added new tasks and prioritized them.                                                                                                                 
