@@ -1,0 +1,42 @@
+**Sprint Planning 6/2/2020 **
+**2:30-4:30**
+
+- Ice Breaker
+- Create working agreement
+- Discuss scrum and how the project will be managed/ github and wiki
+- Figure out meeting times
+
+**Sprint Planning 6/5/2020**
+**2:00-3:30**
+
+- Talk about having daily check-ins
+- Get phone numbers and emails
+- Have developers show progress
+- Create tasks for Monday
+
+**Sprint Planning 6/8/2020**
+**2:00-2:30**
+
+- Create and assign tasks
+
+**Sprint Planning 6/10/2020**
+**2:00-3:00**
+
+- Have team show what they accomplished
+- Close tasks
+- Assign new tasks
+- Go over hour logging and daily check-ins
+
+**Sprint Planning 6/12/2020**
+**2:00-3:00**
+
+- Show progress
+- Create and assign tasks
+- Introduce working meetings
+
+**Sprint Planning 6/15/2020**
+**2:00-3:00**
+
+- Hold retrospective 
+- Create and assign tasks
+- Figure out time for working meeting
