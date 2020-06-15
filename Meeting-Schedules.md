@@ -41,3 +41,9 @@
 - Prioritize tasks
 - Create and assign tasks
 - Figure out time for working meeting
+
+
+**Working Meeting 6/16/2020**
+**2:00-3:30**
+
+- Work on tasks
