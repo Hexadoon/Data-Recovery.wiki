@@ -1,4 +1,4 @@
-**Sprint Planning 6/2/2020 **
+**Sprint Planning 6/2/2020**
 **2:30-4:30**
 
 - Ice Breaker
