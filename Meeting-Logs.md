@@ -22,4 +22,10 @@ Team members showed what they accomplished during the sprint. Character model fe
 **Sprint Planning 6/12/2020**
 **2:03-2:34**
 
-Akash added enemy movement and damage and is working on player respawn. Akash showed his progress. Mike did the animations for jump, run, aim, and idle. Wasn’t sure how to do shooting animation. Mike showed his animations. Jump should have knees bend. Replaced “new tasks” column with “sd planned tasks” and “g planned tasks”. Added new tasks and prioritized them.                                                                                                                 
+Akash added enemy movement and damage and is working on player respawn. Akash showed his progress. Mike did the animations for jump, run, aim, and idle. Wasn’t sure how to do shooting animation. Mike showed his animations. Jump should have knees bend. Replaced “new tasks” column with “sd planned tasks” and “g planned tasks”. Added new tasks and prioritized them.   
+
+
+**Sprint Planning 6/15/2020**
+**2:02-3:04**     
+
+Held retrospective. Nick created map layout. Akash needs assets before he can start work on his tasks. Prioritized tasks in G planned tasks. Prioritized SD planned tasks. Mike will be able to get tasks for creating animations for aiming and movement after the meeting so that the SD’s can get started on their tasks as soon as possible. We had problems with the animations that would make it harder for Akash to implement them in the game. Mike and Akash will work together to solve the problem during the working meeting. Working meeting at 2PM. Maggie cannot make it at 2 but Akash and Maggie will meet separately. Reminder to log hours and write description of logged hours, and daily check-in on Discord between 8-9PM.                                                                                                         
