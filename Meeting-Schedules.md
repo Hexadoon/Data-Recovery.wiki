@@ -38,5 +38,6 @@
 **2:00-3:00**
 
 - Hold retrospective 
+- Prioritize tasks
 - Create and assign tasks
 - Figure out time for working meeting
