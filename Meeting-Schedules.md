@@ -54,3 +54,5 @@
 - Go over Read Me
 - Show progress and close tasks
 - Create and assign tasks
+- Add more tasks to backlog
+
