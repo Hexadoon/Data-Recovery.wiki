@@ -51,6 +51,7 @@
 **Planning Meeting 6/17/2020**
 **2:00-3:00**
 
+- Go over how to log hours and do daily check ins
 - Go over Read Me
 - Show progress and close tasks
 - Create and assign tasks
