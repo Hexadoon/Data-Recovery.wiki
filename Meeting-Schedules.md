@@ -54,6 +54,12 @@
 - Go over how to log hours and do daily check ins
 - Go over Read Me
 - Show progress and close tasks
-- Create and assign tasks
+- Assign tasks
 - Add more tasks to backlog
 
+**Planning Meeting 6/19/2020**
+**2:00-3:00**
+
+- Show progress and close tasks
+- Talk about whether SDs can put EXE file in wiki
+- Assign tasks
