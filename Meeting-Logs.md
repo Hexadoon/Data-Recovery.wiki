@@ -28,4 +28,9 @@ Akash added enemy movement and damage and is working on player respawn. Akash sh
 **Sprint Planning 6/15/2020**
 **2:02-3:04**     
 
-Held retrospective. Nick created map layout. Akash needs assets before he can start work on his tasks. Prioritized tasks in G planned tasks. Prioritized SD planned tasks. Mike will be able to get tasks for creating animations for aiming and movement after the meeting so that the SD’s can get started on their tasks as soon as possible. We had problems with the animations that would make it harder for Akash to implement them in the game. Mike and Akash will work together to solve the problem during the working meeting. Working meeting at 2PM. Maggie cannot make it at 2 but Akash and Maggie will meet separately. Reminder to log hours and write description of logged hours, and daily check-in on Discord between 8-9PM.                                                                                                         
+Held retrospective. Nick created map layout. Akash needs assets before he can start work on his tasks. Prioritized tasks in G planned tasks. Prioritized SD planned tasks. Mike will be able to get tasks for creating animations for aiming and movement after the meeting so that the SD’s can get started on their tasks as soon as possible. We had problems with the animations that would make it harder for Akash to implement them in the game. Mike and Akash will work together to solve the problem during the working meeting. Working meeting at 2PM. Maggie cannot make it at 2 but Akash and Maggie will meet separately. Reminder to log hours and write description of logged hours, and daily check-in on Discord between 8-9PM.
+
+**Sprint Planning 6/17/2020**
+**2:00-2:45**    
+
+Went over Read Me outline and clarified how to log hours and do daily check ins. Animation tasks were rejected, they will be redone in a different way that is easier for Akash to implement into the game. Assigned tasks and hours. Brainstormed new tasks to add to backlog.                                                                                                           
