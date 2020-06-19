@@ -33,4 +33,9 @@ Held retrospective. Nick created map layout. Akash needs assets before he can st
 **Sprint Planning 6/17/2020**
 **2:00-2:45**    
 
-Went over Read Me outline and clarified how to log hours and do daily check ins. Animation tasks were rejected, they will be redone in a different way that is easier for Akash to implement into the game. Assigned tasks and hours. Brainstormed new tasks to add to backlog.                                                                                                           
+Went over Read Me outline and clarified how to log hours and do daily check ins. Animation tasks were rejected, they will be redone in a different way that is easier for Akash to implement into the game. Assigned tasks and hours. Brainstormed new tasks to add to backlog.       
+
+**Sprint Planning 6/19/2020**
+**2:05-2:41**    
+
+Clarified how to log hours and do daily check ins. Daily check in bullets are on the front page of the wiki, daily check ins should be done in the Discord while logging hours should be done as comments under the appropriate tasks and should include a brief description of what got done. Discussed putting a link to an EXE file of the build in the wiki and the README. We cannot upload the file on the wiki, but we can put the link in the README which will be automatically updated every time the build is updated in the repository. Mike had to separate each frame of his animations instead of having them all in one file. All tasks were achieved and were closed.                                                                                                     
