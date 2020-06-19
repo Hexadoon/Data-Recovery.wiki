@@ -60,6 +60,7 @@
 **Planning Meeting 6/19/2020**
 **2:00-3:00**
 
+- Talk about daily check ins and logging hours
 - Show progress and close tasks
 - Talk about whether SDs can put EXE file in wiki
 - Assign tasks
