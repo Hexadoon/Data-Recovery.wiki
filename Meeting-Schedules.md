@@ -66,9 +66,10 @@
 
 
 **Planning Meeting 6/22/2020**
-**2:00-3:00**
+**2:00-3:30**
 
 - Hold Sprint Retrospective
+- Discuss presentation workshop
 - Get build link in README
 - Discuss making trailer/ gameplay video
 - Assign tasks
