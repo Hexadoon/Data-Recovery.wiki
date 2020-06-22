@@ -69,4 +69,6 @@
 **2:00-3:00**
 
 - Hold Sprint Retrospective
+- Get build link in README
+- Discuss making trailer/ gameplay video
 - Assign tasks
