@@ -79,5 +79,5 @@
 **2:00-3:00**
 
 - Discuss moving Friday meeting time
-- Close tasks
+- Show progress and close tasks
 - Assign tasks
