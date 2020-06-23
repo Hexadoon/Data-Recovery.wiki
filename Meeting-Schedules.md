@@ -73,3 +73,11 @@
 - Get build link in README
 - Discuss making trailer/ gameplay video
 - Assign tasks
+
+
+**Planning Meeting 6/24/2020**
+**2:00-3:00**
+
+- Discuss moving Friday meeting time
+- Close tasks
+- Assign tasks
