@@ -81,3 +81,9 @@
 - Discuss moving Friday meeting time
 - Show progress and close tasks
 - Assign tasks
+
+**Planning Meeting 6/26/2020**
+**2:00-3:00**
+
+- Go over README
+- Show progress and close tasks
