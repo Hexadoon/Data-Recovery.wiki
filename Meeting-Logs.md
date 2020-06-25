@@ -1,5 +1,4 @@
-**Sprint Planning 6/2/2020**
-**2:37-3:32**
+c
 
 Did introductions. Wanted to figure out scope and how much the developers think they can accomplish in our short time frame. The game will have a story element to it, depends on how much we are able to get done with the base gameplay. Most important part of the game is movement through the environments. We will build the map. Akash will use Unity because he has more experience with it. It will be a 2D game. Art style would be close to Megaman but with more cityscape. Made working agreement. Monday Wednesday Friday as meeting days at 2PM, Akash is busy on Sundays. Will meet next on Thursday or Friday this week, start MWF schedule next week. Take about 2 weeks to get movement done. Gameplay will be a side-scrolling platformer. Akash will be able to get walking, jumping, shooting, and a basic plain by Friday. 10 hours to get test map done. Walking/ jumping 6 hours. Background map can be a simple looping picture. Mike will sketch out an outline of a map, 7 hours. Get preliminary ideas of characters done. Ryan and Nick will design a level. Team members will keep track of their hours on paper.
 
@@ -43,4 +42,9 @@ Clarified how to log hours and do daily check ins. Daily check in bullets are on
 **Sprint Planning 6/22/2020**
 **2:01-2:59**   
 
-Held retrospective. We went over Bills presentation workshop. Short quick presentations that go over how we built the game and the features we implemented. Show off what we got done and say our future goals. Tuesday the 30th is the presentation. Implementing character art and aminations in-game is top priority. Implement boss fight, will shoot, rush, and jump. Will use empty space in existing map and have screen lock in place and block player in. Boss can be large guy in business suit with armor and weapons. Basic enemies will be tanks that require minimal animations. Ryan will make gameplay video. Assigned and wrote descriptions for tasks.                                                                                                  
+Held retrospective. We went over Bills presentation workshop. Short quick presentations that go over how we built the game and the features we implemented. Show off what we got done and say our future goals. Tuesday the 30th is the presentation. Implementing character art and aminations in-game is top priority. Implement boss fight, will shoot, rush, and jump. Will use empty space in existing map and have screen lock in place and block player in. Boss can be large guy in business suit with armor and weapons. Basic enemies will be tanks that require minimal animations. Ryan will make gameplay video. Assigned and wrote descriptions for tasks.     
+
+**Sprint Planning 6/24/2020**
+**2:00-2:40**    
+
+Showed progress and closed all tasks but programming boss. Player character could be smaller, about 80% of what he is. In final sprint, we need to finish programming and animating the boss and the enemies. Created and assigned tasks.                                                                                          
