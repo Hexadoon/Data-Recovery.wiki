@@ -87,3 +87,9 @@
 
 - Go over README
 - Show progress and close tasks
+
+**Planning Meeting 6/29/2020**
+**2:00-3:00**
+
+- Go over presentation
+- Have fun
