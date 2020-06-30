@@ -47,4 +47,9 @@ Held retrospective. We went over Bills presentation workshop. Short quick presen
 **Sprint Planning 6/24/2020**
 **2:00-2:40**    
 
-Showed progress and closed all tasks but programming boss. Player character could be smaller, about 80% of what he is. In final sprint, we need to finish programming and animating the boss and the enemies. Created and assigned tasks.                                                                                          
+Showed progress and closed all tasks but programming boss. Player character could be smaller, about 80% of what he is. In final sprint, we need to finish programming and animating the boss and the enemies. Created and assigned tasks.          
+
+**Team Meeting 6/29/2020**
+**2:02-3:27**      
+
+Ryan and Nick went over presentation and slides. We played Scribblio.                                                                               
