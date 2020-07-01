@@ -93,3 +93,9 @@
 
 - Go over presentation
 - Have fun
+
+**Post-Mortem Meeting 7/1/2020**
+**2:00-3:00**
+
+- Go over how presentation went and feedback
+- Hold post-mortem
