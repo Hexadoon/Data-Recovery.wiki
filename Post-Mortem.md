@@ -36,7 +36,7 @@ The team did not communicate well when it came to not understanding something. T
 
 ## What We Learned
 
-1.Maggie learned how to use Unity.******
+1.Maggie learned how to use Unity.
 
 2.Mike learned how to animate using Unity and Illustrator.
 
