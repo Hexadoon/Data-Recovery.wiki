@@ -30,8 +30,8 @@ The team did not communicate well when it came to not understanding something. T
 
 ## How We Can Improve
 
-## 1.With experience, to better estimate hours for tasks.
-## 2.Communicate better, especially when having trouble with something. 
+**1.With experience, to better estimate hours for tasks.**
+**2.Communicate better, especially when having trouble with something. **
 
 ## What We Learned
 
