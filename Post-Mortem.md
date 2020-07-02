@@ -31,12 +31,17 @@ The team did not communicate well when it came to not understanding something. T
 ## How We Can Improve
 
 **1.With experience, to better estimate hours for tasks.**
-**2.Communicate better, especially when having trouble with something. **
+
+**2.Communicate better, especially when having trouble with something.**
 
 ## What We Learned
 
 **1.Maggie learned how to use Unity.**
+
 **2.Mike learned how to animate using Unity and Illustrator.**
+
 **3.Akash learned how to collaborate on Github and use new features with Unity.**
+
 **4.Ryan and Nick learned how to better manage a team remotely.**
+
 **5.Nick learned how to work with another manager.**
